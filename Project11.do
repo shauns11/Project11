@@ -5,7 +5,7 @@
     Purpose:    Using Git and GitHub within Stata do-files.
     Input:      Stata commands
     Output:     Documented version control
-	Location:   "C:/Git/Project1/Project1.do" 
+	Location:   "C:/Git/Project11/Project11.do" 
 	Run:		Stata
 ==============================================================================*/
 
