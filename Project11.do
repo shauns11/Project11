@@ -68,7 +68,7 @@ display _newline "Run `date' at `time'"
 !git commit -m "Commit 2" 
 !git push -u origin main 
 
-di "Project1.do finished"
+di "Project11.do finished"
 
 
 
